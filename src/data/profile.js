@@ -16,8 +16,8 @@ export const profile = {
     'Application security',
     'Secure software development',
   ],
-  links: {
-    github: '',
+    links: {
+    github: 'https://github.com/kagwanum-israel',
     linkedin: '',
   },
 }
