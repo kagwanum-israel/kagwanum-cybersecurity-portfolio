@@ -1,9 +1,9 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
+import Skills from './components/Skills'
 
 const sections = [
-  'skills',
   'projects',
   'certifications',
   'research',
@@ -25,6 +25,7 @@ function App() {
       <main id="main">
         <Hero />
         <About />
+        <Skills />
         {sections.map((id) => (
           <section
             key={id}
