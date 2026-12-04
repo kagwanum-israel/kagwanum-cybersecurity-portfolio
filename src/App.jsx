@@ -1,4 +1,5 @@
 import Navbar from './components/Navbar'
+import Hero from './components/Hero'
 
 const sections = [
   'about',
@@ -22,6 +23,7 @@ function App() {
       <Navbar />
 
       <main id="main">
+        <Hero />
         {sections.map((id) => (
           <section
             key={id}
