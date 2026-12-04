@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Design tokens: defined once, usable as Tailwind classes everywhere */
+@theme {
+  /* Backgrounds and surfaces: black to deep navy */
+  --color-ink-950: #050811;
+  --color-ink-900: #0a1020;
+  --color-ink-800: #111a30;
+  --color-ink-700: #1c2744;
+
+  /* Text: soft white and muted blue-grey */
+  --color-ink-100: #e8edf6;
+  --color-ink-300: #a3b1cc;
+
+  /* Accent: one restrained green */
+  --color-accent-400: #3ddc97;
+  --color-accent-500: #1fb87a;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+/* Base styles applied to the whole site */
+body {
+  background-color: var(--color-ink-950);
+  color: var(--color-ink-100);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Visible keyboard focus: an accessibility requirement */
+:focus-visible {
+  outline: 2px solid var(--color-accent-400);
+  outline-offset: 3px;
+}
+
+/* Smooth scrolling, but only for people who haven't asked for less motion */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
